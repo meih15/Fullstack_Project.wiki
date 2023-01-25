@@ -5,7 +5,7 @@ Welcome to the Fullstack_Project wiki!
 [ameizon live link](no link yet)
 
 +[MVP List](mvp-list)
-+[Database Schema]
-+[Sample State]
-+[Frontend Routes and Components]
-+[Backend Routes]
++[Database Schema](database-schema)
++[Sample State](sample-state)
++[Frontend Routes and Components](frontend-routes-and-components)
++[Backend Routes](backend-routes)
