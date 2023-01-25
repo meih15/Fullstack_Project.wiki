@@ -2,7 +2,7 @@ Welcome to the Fullstack_Project wiki!
 
 # Ameizon Design Documents
 
-[Ameizon live](no link yet)
+[Ameizon live]()
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
