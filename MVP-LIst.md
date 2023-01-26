@@ -1,6 +1,6 @@
 # Features List
 
-1. Hosting
+## 1. Hosting
 
 2. New account creation, login and guest/demo login
 - Users can create new account, login, and logout
