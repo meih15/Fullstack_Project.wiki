@@ -13,7 +13,7 @@
 | updated_at      | datetime  | not null                  |
 
 + has_many products
-+ has_many cart items
++ has_many cart_items
 + has_many reviews
 
 ## Products
