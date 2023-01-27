@@ -10,7 +10,11 @@
 | session_token   | string    | not null, indexed, unique |  
 | password_digest | string    | not null                  | 
 | created_at      | datetime  | not null                  |  
-| updated_at      | datetime  | not null                  | 
+| updated_at      | datetime  | not null                  |
+
++ has_many products
++ has_many cart items
++ has_many reviews
 
 ## Products
 
@@ -28,6 +32,10 @@
 | created_at     | datetime  | not null                       |  
 | updated_at     | datetime  | not null                       | 
 
++ belongs_to seller
++ belongs_to category
++ has_many reviews
+
 ## Carts
 
 | Column Name | Data Type | Details                        |     
@@ -36,6 +44,8 @@
 | user_id     | bigint    | not null, indexed, foreign key | 
 | created_at  | datetime  | not null                       |  
 | updated_at  | datetime  | not null                       |   
+
++ belongs_to user
    
 ## Cart Items
 | Column Name | Data Type | Details                        | 
@@ -47,6 +57,9 @@
 | created_at  | datetime  | not null                       |     
 | updated_at  | datetime  | not null                       |   
 
++ belongs_to cart
++ belongs_to product
+
 ## Categories
 
 | Column Name  | Data Type | Details                        |     
@@ -55,6 +68,8 @@
 | category     | bigint    | not null, indexed, foreign key | 
 | created_at   | datetime  | not null                       |  
 | updated_at   | datetime  | not null                       |   
+
++ has_many products
    
 
 ## Reviews
@@ -66,6 +81,9 @@
 | user_id     | bigint    | not null, indexed, foreign key |   
 | created_at  | datetime  | not null                       |  
 | updated_at  | datetime  | not null                       |   
+
++ belongs_to product
++ belongs_to user
 
 
 
