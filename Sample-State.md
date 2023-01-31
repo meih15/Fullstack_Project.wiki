@@ -1,5 +1,6 @@
+```javascript
 {
-entities: {
+ entities: {
     users: {
         2: {
             id: 2,
@@ -29,13 +30,13 @@ entities: {
         3: {
             id: 3,
             category: 'Food and Groceries',
-        }
+        },
     },
     products: {
         1: {
             id: 1,
             productName: "Nintendo Switch - OLED Model with White Joy-con",
-            description: "Introducing the newest member of the Nintendo Switch family. Play at home on the TV or on-the-go with a vibrant 7-inch OLED screen with the Nintendo Switch – OLED Model system.",
+            description: "Introducing the newest member of the Nintendo Switch family.",
             productImage: "http://example.com/switch.jpg"
             inventory: 150, 
             price: 349.00,
@@ -134,3 +135,4 @@ entities: {
         currentUser: 2
     }
 }
+```
