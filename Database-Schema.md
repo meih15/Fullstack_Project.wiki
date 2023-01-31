@@ -25,8 +25,7 @@
 | description    | text      | not null                       |     
 | product_image  | string    | not null                       |    
 | inventory      | bigint    | not null                       |    
-| price_cents    | integer   | not null, default value: 0     |  
-| price_currency | string    | not null, default: USD         |   
+| price          | float     | not null, default value: 0.00  |    
 | seller_id      | bigint    | not null, indexed, foreign key |   
 | category_id    | bigint    | not null, indexed, foreign key |  
 | created_at     | datetime  | not null                       |  
