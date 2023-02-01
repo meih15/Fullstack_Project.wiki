@@ -1,7 +1,7 @@
 # Frontend Routes and Components
 
 + /
-Splash
+   + Splash
 + /login
    + SessionForm
 + /signup
