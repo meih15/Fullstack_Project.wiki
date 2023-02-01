@@ -12,9 +12,9 @@
 | created_at      | datetime  | not null                  |  
 | updated_at      | datetime  | not null                  |
 
-+ has_many products
-+ has_many cart_items
-+ has_many reviews
++ `has_many` products
++ `has_many` cart_items
++ `has_many` reviews
 
 ## Products
 
@@ -31,9 +31,9 @@
 | created_at     | datetime  | not null                       |  
 | updated_at     | datetime  | not null                       | 
 
-+ belongs_to seller
-+ belongs_to category
-+ has_many reviews
++ `belongs_to` seller
++ `belongs_to` category
++ `has_many` reviews
 
 ## Carts
 
@@ -44,7 +44,7 @@
 | created_at  | datetime  | not null                       |  
 | updated_at  | datetime  | not null                       |   
 
-+ belongs_to user
++ `belongs_to` user
    
 ## Cart Items
 | Column Name | Data Type | Details                        | 
@@ -56,8 +56,8 @@
 | created_at  | datetime  | not null                       |     
 | updated_at  | datetime  | not null                       |   
 
-+ belongs_to cart
-+ belongs_to product
++ `belongs_to` cart
++ `belongs_to` product
 
 ## Categories
 
@@ -68,7 +68,7 @@
 | created_at   | datetime  | not null                       |  
 | updated_at   | datetime  | not null                       |   
 
-+ has_many products
++ `has_many` products
    
 
 ## Reviews
@@ -81,8 +81,8 @@
 | created_at  | datetime  | not null                       |  
 | updated_at  | datetime  | not null                       |   
 
-+ belongs_to product
-+ belongs_to user
++ `belongs_to` product
++ `belongs_to` user
 
 
 
