@@ -20,23 +20,23 @@
 + `PATCH /api/products/:id` - updates a product
 + `DELETE /api/products/:id` - deletes a product
 
-## carts
+## `carts`
 
 + `GET /api/carts/:id` - returns a single cart
 
 
-## cart items
+## `cart items`
 + `GET /api/cart_items` - returns a list of cart items
 + `GET /api/cart_items/:id` - returns a single cart item
 + `POST /api/cart_items` - creates a new cart item
 + `PATCH /api/cart_items/:id` - updates a cart item
 + `DELETE /api/cart_items/:id` - deletes a cart item
 
-## categories
+## `categories`
 + `GET /api/categories` - returns a list of categories
 + `GET /api/categories/:id` - returns a single category
 
-## reviews
+## `reviews`
 + `GET /api/reviews` - returns a list of reviews
 + `GET /api/reviews/:id` - returns a single review
 + `POST /api/reviews` - creates a new review
