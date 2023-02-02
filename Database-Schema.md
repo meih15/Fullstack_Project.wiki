@@ -22,7 +22,8 @@
 |----------------|-----------|--------------------------------|
 | id             | integer   | not null, primary key          |    
 | product_name   | string    | not null, indexed, unique      |    
-| description    | text      | not null                       |     
+| description    | text      | not null                       |
+| category       | string    | not null, indexed,             |      
 | product_image  | string    | not null                       |    
 | inventory      | bigint    | not null                       |    
 | price          | float     | not null, default value: 0.00  |    
@@ -59,18 +60,7 @@
 + `belongs_to` cart
 + `belongs_to` product
 
-## Categories
-
-| Column Name  | Data Type | Details                        |     
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| category     | bigint    | not null, indexed, foreign key | 
-| created_at   | datetime  | not null                       |  
-| updated_at   | datetime  | not null                       |   
-
-+ `has_many` products
-   
-
+  
 ## Reviews
 
 | Column Name | Data Type | Details                        |   
