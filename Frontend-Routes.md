@@ -11,6 +11,8 @@
       + `ProductIndexItem`
 + `/products/productId`
    + `ProductShow`
+   + `ReviewIndex`
+      + `ReviewIndexItem`
 + `/cart`
    + `CartIndex`
      + `CartIndexItem`
@@ -25,5 +27,3 @@
    + `ReviewForm`
 + `/users/userId`
    + `ProfileComponent`
-   + `ReviewIndex`
-      + `ReviewIndexItem`
