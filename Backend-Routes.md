@@ -32,9 +32,6 @@
 + `PATCH /api/cart_items/:id` - updates a cart item
 + `DELETE /api/cart_items/:id` - deletes a cart item
 
-## `categories`
-+ `GET /api/categories` - returns a list of categories
-+ `GET /api/categories/:id` - returns a single category
 
 ## `reviews`
 + `GET /api/reviews` - returns a list of reviews
