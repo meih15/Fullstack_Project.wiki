@@ -14,8 +14,6 @@
 + `/cart`
    + `CartIndex`
      + `CartIndexItem`
-+ `/cart/cartId`
-   + `CartShow`
 + `/categories`
    + `CategoryIndex`
      + `CategoryIndexItem`
