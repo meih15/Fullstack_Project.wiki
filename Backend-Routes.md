@@ -1,5 +1,8 @@
 # Backend Routes
 
+## HTML
++ `GET /` - `StaticPagesController#root` 
+
 ## `users`
 
 + `GET /api/users` - returns a list of users (for user search option)
