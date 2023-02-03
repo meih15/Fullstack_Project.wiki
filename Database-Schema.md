@@ -47,7 +47,7 @@
 
 + `belongs_to` user
    
-## `cart Items`
+## `cart_items`
 | Column Name | Data Type | Details                        | 
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |      
