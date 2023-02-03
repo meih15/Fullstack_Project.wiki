@@ -122,16 +122,16 @@
             comment: "This sunscreen is okay",
         },
     },
-    ui: {
+ ui: {
         loading: true/false
     },
-    errors: {
+ errors: {
         login: ["Incorrect credentials"],
         productForm: ["Please enter a valid product"],
         reviewForm: ["Please enter a valid review"],
         signup: ["Please try again, invalid username/password"]
     },
-    session: { 
+ session: { 
         currentUser: 2
     }
 }
