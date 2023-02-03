@@ -27,7 +27,7 @@
             inventory: 150, 
             price: 349.00,
             sellerId: 8,
-            categoryId: 1,
+            category: Electronics,
             
         },
         2: {
@@ -38,7 +38,7 @@
             inventory: 15, 
             price: 9.00,
             sellerId: 15,
-            categoryId: 3,
+            category: Food,
         },
         3: {
             id: 3,
@@ -48,7 +48,7 @@
             inventory: 1500, 
             price: 20.00,
             sellerId: 2,
-            categoryId: 2,
+            category: Beauty,
         },
     },
     cart: {
