@@ -48,7 +48,7 @@
             id: 2,
             productName: "Grapes",
             description: "A cluster of small round fruits",
-            productImage: "http://example.com/grapes.jpg"
+            productImage: "http://example.com/grapes.jpg",
             inventory: 15, 
             price: 9.00,
             sellerId: 15,
@@ -58,7 +58,7 @@
             id: 3,
             productName: "Sunscreen",
             description: "Protection from the sun for the face",
-            productImage: "http://example.com/sunscreen.jpg"
+            productImage: "http://example.com/sunscreen.jpg",
             inventory: 1500, 
             price: 20.00,
             sellerId: 2,
