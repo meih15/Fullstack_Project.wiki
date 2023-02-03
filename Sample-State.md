@@ -4,17 +4,20 @@
     users: {
         2: {
             id: 2,
-            username: "Mei Huang",
+            name: "Mei Huang",
+            phone_number: "6463270027"
             email: "mei.huang15@gmail.com",
         },
         8: {
             id: 8,
-            username: "Tyler Chau",
+            name: "Tyler Chau",
+            phone_number: "7188888888"
             email: "tylerchau88@gmail.com",
         },
         15: {
             id: 15,
-            username: "Bonnie Fan",
+            name: "Bonnie Fan",
+            phone_number: "3472350000"
             email: "cowbee@yahoo.com",
         },
     },
