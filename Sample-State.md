@@ -40,7 +40,7 @@
             productImage: "http://example.com/switch.jpg"
             inventory: 150, 
             price: 349.00,
-            sellerId: 8
+            sellerId: 8,
             categoryId: 1,
             
         },
@@ -51,7 +51,7 @@
             productImage: "http://example.com/grapes.jpg"
             inventory: 15, 
             price: 9.00,
-            sellerId: 15
+            sellerId: 15,
             categoryId: 3,
         },
         3: {
@@ -61,7 +61,7 @@
             productImage: "http://example.com/sunscreen.jpg"
             inventory: 1500, 
             price: 20.00,
-            sellerId: 2
+            sellerId: 2,
             categoryId: 2,
         },
     },
