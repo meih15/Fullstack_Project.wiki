@@ -15,6 +15,10 @@
 + `has_many` products
 + `has_many` reviews
 + `has_one` cart
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ index on `password_digest, unique: true`
 
 ## `products`
 
@@ -23,7 +27,7 @@
 | `id`             | integer   | not null, primary key          |    
 | `product_name`   | string    | not null, indexed, unique      |    
 | `description`    | text      | not null                       |
-| `category`       | string    | not null, indexed,             |      
+| `category`       | string    | not null                       |      
 | `product_image`  | string    | not null                       |    
 | `inventory`      | bigint    | not null                       |    
 | `price`          | float     | not null, default value: 0.00  |    
@@ -33,7 +37,9 @@
 
 + `belongs_to` seller
 + `has_many` reviews
-
++ `seller_id` references `users`
++ index on `product_name, unique: true`
++ index on `seller_id, unique: true, foreign_key: true`
 
 ## `carts`
 
@@ -45,6 +51,8 @@
 | `updated_at`  | datetime  | not null                       |   
 
 + `belongs_to` user
++ `user_id` references `users`
++ index on `user_id, unique: true, foreign_key: true`
    
 ## `cart_items`
 | Column Name   | Data Type | Details                        | 
@@ -58,6 +66,10 @@
 
 + `belongs_to` cart
 + `belongs_to` product
++ `cart_id` references `carts`
++ `product_id` references `products`
++ index on `cart_id, unique: true, foreign_key: true`
++ index on `product_id, unique: true, foreign_key: true`
 
   
 ## `reviews`
@@ -72,6 +84,10 @@
 
 + `belongs_to` product
 + `belongs_to` user
++ `product_id` references `products`
++ `user_id` references `users`
++ index on `product_id, unique: true, foreign_key: true`
++ index on `username, unique: true, foreign_key: true`
 
 
 
