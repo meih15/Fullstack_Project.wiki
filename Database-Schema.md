@@ -18,19 +18,19 @@
 
 ## `products`
 
-| Column Name    | Data Type | Details                        |  
-|----------------|-----------|--------------------------------|
-| id             | integer   | not null, primary key          |    
-| product_name   | string    | not null, indexed, unique      |    
-| description    | text      | not null                       |
-| category       | string    | not null, indexed,             |      
-| product_image  | string    | not null                       |    
-| inventory      | bigint    | not null                       |    
-| price          | float     | not null, default value: 0.00  |    
-| seller_id      | bigint    | not null, indexed, foreign key |   
-| category_id    | bigint    | not null, indexed, foreign key |  
-| created_at     | datetime  | not null                       |  
-| updated_at     | datetime  | not null                       | 
+| Column Name      | Data Type | Details                        |  
+|----------------  |-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |    
+| `product_name`   | string    | not null, indexed, unique      |    
+| `description`    | text      | not null                       |
+| `category`       | string    | not null, indexed,             |      
+| `product_image`  | string    | not null                       |    
+| `inventory`      | bigint    | not null                       |    
+| `price`          | float     | not null, default value: 0.00  |    
+| `seller_id`      | bigint    | not null, indexed, foreign key |   
+| `category_id`    | bigint    | not null, indexed, foreign key |  
+| `created_at`     | datetime  | not null                       |  
+| `updated_at`     | datetime  | not null                       | 
 
 + `belongs_to` seller
 + `belongs_to` category
@@ -38,24 +38,24 @@
 
 ## `carts`
 
-| Column Name | Data Type | Details                        |     
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | bigint    | not null, indexed, foreign key | 
-| created_at  | datetime  | not null                       |  
-| updated_at  | datetime  | not null                       |   
+| Column Name   | Data Type | Details                        |     
+|-------------  |-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | bigint    | not null, indexed, foreign key | 
+| `created_at`  | datetime  | not null                       |  
+| `updated_at`  | datetime  | not null                       |   
 
 + `belongs_to` user
    
 ## `cart_items`
-| Column Name | Data Type | Details                        | 
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |      
-| cart_id     | bigint    | not null, indexed, foreign key |    
-| product_id  | bigint    | not null, indexed, foreign key |    
-| quantity    | bigint    | not null, default value: 1     |   
-| created_at  | datetime  | not null                       |     
-| updated_at  | datetime  | not null                       |   
+| Column Name   | Data Type | Details                        | 
+|-------------  |-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |      
+| `cart_id`     | bigint    | not null, indexed, foreign key |    
+| `product_id`  | bigint    | not null, indexed, foreign key |    
+| `quantity`    | bigint    | not null, default value: 1     |   
+| `created_at`  | datetime  | not null                       |     
+| `updated_at`  | datetime  | not null                       |   
 
 + `belongs_to` cart
 + `belongs_to` product
@@ -63,13 +63,13 @@
   
 ## `reviews`
 
-| Column Name | Data Type | Details                        |   
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |  
-| product_id  | bigint    | not null, indexed, foreign key |   
-| user_id     | bigint    | not null, indexed, foreign key |   
-| created_at  | datetime  | not null                       |  
-| updated_at  | datetime  | not null                       |   
+| Column Name   | Data Type | Details                        |   
+|-------------  |-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |  
+| `product_id`  | bigint    | not null, indexed, foreign key |   
+| `user_id`     | bigint    | not null, indexed, foreign key |   
+| `created_at`  | datetime  | not null                       |  
+| `updated_at`  | datetime  | not null                       |   
 
 + `belongs_to` product
 + `belongs_to` user
