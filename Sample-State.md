@@ -18,20 +18,6 @@
             email: "cowbee@yahoo.com",
         },
     },
-    categories: {
-        1: {
-            id: 1,
-            category: 'Electronics',
-        },
-        2: {
-            id: 2,
-            category: 'Beauty & Health',
-        },
-        3: {
-            id: 3,
-            category: 'Food and Groceries',
-        },
-    },
     products: {
         1: {
             id: 1,
