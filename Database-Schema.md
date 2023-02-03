@@ -78,7 +78,9 @@
 |-------------  |-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |  
 | `product_id`  | bigint    | not null, indexed, foreign key |   
-| `user_id`     | bigint    | not null, indexed, foreign key |   
+| `user_id`     | bigint    | not null, indexed, foreign key | 
+| `rating`      | integer   | not null                       | 
+| `review`      | text      |                                |
 | `created_at`  | datetime  | not null                       |  
 | `updated_at`  | datetime  | not null                       |   
 
