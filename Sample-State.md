@@ -37,7 +37,7 @@
             id: 1,
             productName: "Nintendo Switch - OLED Model with White Joy-con",
             description: "Introducing the newest member of the Nintendo Switch family.",
-            productImage: "http://example.com/switch.jpg"
+            productImage: "http://example.com/switch.jpg",
             inventory: 150, 
             price: 349.00,
             sellerId: 8,
