@@ -13,8 +13,8 @@
 | `updated_at`     | datetime  | not null                  |
 
 + `has_many` products
-+ `has_many` cart_items
 + `has_many` reviews
++ `has_one` cart
 
 ## `products`
 
@@ -28,13 +28,12 @@
 | `inventory`      | bigint    | not null                       |    
 | `price`          | float     | not null, default value: 0.00  |    
 | `seller_id`      | bigint    | not null, indexed, foreign key |   
-| `category_id`    | bigint    | not null, indexed, foreign key |  
 | `created_at`     | datetime  | not null                       |  
 | `updated_at`     | datetime  | not null                       | 
 
 + `belongs_to` seller
-+ `belongs_to` category
 + `has_many` reviews
+
 
 ## `carts`
 
